@@ -267,16 +267,15 @@ Control {
                                 TextField {
                                     id: textField
                                     Layout.fillWidth: true
-                                    text: label.text
-                                    cursorPosition: 0
-                                    focus: true
-                                    onAccepted: {
-                                        if (text == sensor.name) {
-                                            text = ""
-                                        }
-                                        sensorLabelChanged(sensor.sensorId, text)
-                                        layout.state = ""
+                                    Component.onCompleted: {
+                                        text = label.text
+                                        cursorPosition = 0
                                     }
+                                    focus: true
+                                    // Store the label as it is typed, so OK and Apply save it
+                                    // even if the edit was never confirmed.
+                                    onTextEdited: control.sensorLabelChanged(sensor.sensorId, text == sensor.name ? "" : text)
+                                    onAccepted: layout.state = ""
                                 }
                                 ToolButton {
                                     icon.name: "checkmark"
