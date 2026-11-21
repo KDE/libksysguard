@@ -65,58 +65,63 @@ Kirigami.FormLayout {
         itemCount: root.controller.highPrioritySensorIds.length
     }
 
-    Kirigami.Dialog {
+    QQC2.Dialog {
         id: presetDialog
         modal: true
 
         title: i18nd("KSysGuardSensorFaces", "Load Preset")
 
-        ListView {
+        contentItem: QQC2.ScrollView {
             implicitWidth: Kirigami.Units.gridUnit * 15
-            implicitHeight: Kirigami.Units.gridUnit * 20
-            focus: true
-            model: controller.availablePresetsModel
-            delegate: QQC2.ItemDelegate {
-                id: delegate
-                width: ListView.view.width
+            implicitHeight: presetList.contentHeight
 
-                text: model.display
+            ListView {
+                id: presetList
+                clip: true
+                focus: true
+                model: controller.availablePresetsModel
+                delegate: QQC2.ItemDelegate {
+                    id: delegate
+                    width: ListView.view.width
 
-                contentItem: RowLayout {
-                    spacing: Kirigami.Units.smallSpacing
+                    text: model.display
 
-                    property bool truncated: label.truncated
+                    contentItem: RowLayout {
+                        spacing: Kirigami.Units.smallSpacing
 
-                    QQC2.Label {
-                        id: label
-                        Layout.fillWidth: true
-                        elide: Text.ElideRight
-                        text: delegate.text
-                    }
+                        property bool truncated: label.truncated
 
-                    QQC2.ToolButton {
-                        id: deleteButton
-                        text: i18nd("KSysGuardSensorFaces", "Delete this preset")
-                        icon.name: "delete"
-                        visible: model.writable
-                        onClicked: controller.uninstallPreset(model.pluginId);
-                        display: QQC2.ToolButton.IconOnly
+                        QQC2.Label {
+                            id: label
+                            Layout.fillWidth: true
+                            elide: Text.ElideRight
+                            text: delegate.text
+                        }
 
-                        QQC2.ToolTip {
-                            text: deleteButton.text
+                        QQC2.ToolButton {
+                            id: deleteButton
+                            text: i18nd("KSysGuardSensorFaces", "Delete this preset")
+                            icon.name: "delete"
+                            visible: model.writable
+                            onClicked: controller.uninstallPreset(model.pluginId);
+                            display: QQC2.ToolButton.IconOnly
+
+                            QQC2.ToolTip {
+                                text: deleteButton.text
+                            }
                         }
                     }
-                }
 
-                onClicked: {
-                    cfg_title = model.display;
-                    pendingPreset = model.pluginId;
-                    if (model.config.chartFace) {
-                        cfg_chartFace = model.config.chartFace;
+                    onClicked: {
+                        cfg_title = model.display;
+                        pendingPreset = model.pluginId;
+                        if (model.config.chartFace) {
+                            cfg_chartFace = model.config.chartFace;
+                        }
+
+                        root.configurationChanged();
+                        presetDialog.close();
                     }
-
-                    root.configurationChanged();
-                    presetDialog.close();
                 }
             }
         }
