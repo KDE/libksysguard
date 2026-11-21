@@ -67,6 +67,7 @@ Kirigami.FormLayout {
 
     Kirigami.Dialog {
         id: presetDialog
+        parent: QQC2.Overlay.overlay
         modal: true
 
         title: i18nd("KSysGuardSensorFaces", "Load Preset")
