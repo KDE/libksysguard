@@ -29,7 +29,7 @@ public:
 
     QString path;
     State state = State::Initial;
-    QList<QPair<QString, SensorInfo>> result;
+    QList<std::pair<QString, SensorInfo>> result;
 
     QDBusPendingCallWatcher *watcher = nullptr;
 };
@@ -110,12 +110,12 @@ void KSysGuard::SensorQuery::sortByName()
 {
     QCollator collator;
     collator.setNumericMode(true);
-    std::sort(d->result.begin(), d->result.end(), [&collator](const QPair<QString, SensorInfo> &left, const QPair<QString, SensorInfo> &right) {
+    std::sort(d->result.begin(), d->result.end(), [&collator](const std::pair<QString, SensorInfo> &left, const std::pair<QString, SensorInfo> &right) {
         return collator.compare(left.second.name, right.second.name) < 0;
     });
 }
 
-QList<QPair<QString, SensorInfo>> KSysGuard::SensorQuery::result() const
+QList<std::pair<QString, SensorInfo>> KSysGuard::SensorQuery::result() const
 {
     return d->result;
 }
@@ -125,7 +125,7 @@ void KSysGuard::SensorQuery::Private::updateResult(const QDBusPendingReply<Senso
     if (path.isEmpty()) { // add everything
         const SensorInfoMap response = reply.value();
         for (auto it = response.constBegin(); it != response.constEnd(); it++) {
-            result.append(qMakePair(it.key(), it.value()));
+            result.append(std::make_pair(it.key(), it.value()));
         }
         return;
     }
@@ -135,7 +135,7 @@ void KSysGuard::SensorQuery::Private::updateResult(const QDBusPendingReply<Senso
     const auto sensorIds = reply.value().keys();
     for (auto id : sensorIds) {
         if (id == path || regexp.match(id).hasMatch()) {
-            result.append(qMakePair(id, reply.value().value(id)));
+            result.append(std::make_pair(id, reply.value().value(id)));
         }
     }
 }

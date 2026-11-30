@@ -134,7 +134,7 @@ public:
     FacesModel *availableFacesModel = nullptr;
     PresetsModel *availablePresetsModel = nullptr;
 
-    static QList<QPair<QRegularExpression, QString>> sensorIdReplacements;
+    static QList<std::pair<QRegularExpression, QString>> sensorIdReplacements;
     static QRegularExpression oldDiskSensor;
     static QRegularExpression oldPartitionSensor;
 };

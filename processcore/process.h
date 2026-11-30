@@ -257,7 +257,7 @@ public:
     void setChanges(Change changes);
     void addChange(Change change);
 
-    using Updates = QList<QPair<Change, QVariant>>;
+    using Updates = QList<std::pair<Change, QVariant>>;
 
     MemoryInfo *memoryInfo();
 
