@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KSysGuardSensorFaces\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-04-22 00:47+0000\n"
+"POT-Creation-Date: 2026-12-03 20:17+0000\n"
 "PO-Revision-Date: 2026-05-15 22:13+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -98,12 +98,12 @@ msgid_plural "Total Sensors"
 msgstr[0] "Gesamtsensor"
 msgstr[1] "Gesamtsensoren"
 
-#: ConfigSensors.qml:150
+#: ConfigSensors.qml:149
 #, kde-format
 msgid "Sensors"
 msgstr "Sensoren"
 
-#: ConfigSensors.qml:176
+#: ConfigSensors.qml:174
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "Nur-Text-Sensoren"
