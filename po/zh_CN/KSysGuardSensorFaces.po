@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-12-03 20:17+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -94,12 +94,12 @@ msgid "Total Sensor"
 msgid_plural "Total Sensors"
 msgstr[0] "全部传感器"
 
-#: ConfigSensors.qml:150
+#: ConfigSensors.qml:149
 #, kde-format
 msgid "Sensors"
 msgstr "传感器"
 
-#: ConfigSensors.qml:176
+#: ConfigSensors.qml:174
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "仅文本传感器"

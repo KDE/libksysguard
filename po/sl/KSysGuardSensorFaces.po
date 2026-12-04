@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libksysguard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-12-03 20:17+0000\n"
 "PO-Revision-Date: 2025-09-19 07:52+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -98,12 +98,12 @@ msgstr[1] "Totalna senzorja"
 msgstr[2] "Totalni senzorji"
 msgstr[3] "Totalni senzorji"
 
-#: ConfigSensors.qml:150
+#: ConfigSensors.qml:149
 #, kde-format
 msgid "Sensors"
 msgstr "Senzorji"
 
-#: ConfigSensors.qml:176
+#: ConfigSensors.qml:174
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "Senzorji samo kot besedilo"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libksysguard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-12-03 20:17+0000\n"
 "PO-Revision-Date: 2025-10-15 16:49+0300\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: none\n"
@@ -99,12 +99,12 @@ msgstr[1] "Bendri jutikliai"
 msgstr[2] "Bendri jutikliai"
 msgstr[3] "Bendri jutikliai"
 
-#: ConfigSensors.qml:150
+#: ConfigSensors.qml:149
 #, kde-format
 msgid "Sensors"
 msgstr "Jutikliai"
 
-#: ConfigSensors.qml:176
+#: ConfigSensors.qml:174
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "Tik tekstiniai jutikliai"

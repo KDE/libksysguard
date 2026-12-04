@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libksysguard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-12-03 20:17+0000\n"
 "PO-Revision-Date: 2025-09-22 03:46+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -97,12 +97,12 @@ msgid "Total Sensor"
 msgid_plural "Total Sensors"
 msgstr[0] "總計感測器"
 
-#: ConfigSensors.qml:150
+#: ConfigSensors.qml:149
 #, kde-format
 msgid "Sensors"
 msgstr "感測器"
 
-#: ConfigSensors.qml:176
+#: ConfigSensors.qml:174
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "僅文字的感測器"
