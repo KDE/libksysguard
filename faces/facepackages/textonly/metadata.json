@@ -47,6 +47,7 @@
                 "Name[sv]": "Marco Martin",
                 "Name[tr]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -95,6 +96,7 @@
         "Name[tr]": "Yalnızca Metin",
         "Name[ug]": "تېكىستلا",
         "Name[uk]": "Лише текст",
+        "Name[uz]": "Faqat matn",
         "Name[zh_CN]": "仅文本",
         "Name[zh_TW]": "僅文字",
         "Version": "1.0",

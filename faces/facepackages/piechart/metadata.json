@@ -47,6 +47,7 @@
                 "Name[sv]": "Marco Martin",
                 "Name[tr]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -94,6 +95,7 @@
         "Name[sv]": "Cirkeldiagram",
         "Name[tr]": "Pasta Grafiği",
         "Name[uk]": "Кругова діаграма",
+        "Name[uz]": "Doiraviy diagramma (sektorli)",
         "Name[zh_CN]": "饼状图",
         "Name[zh_TW]": "圓餅圖",
         "Version": "1.0",

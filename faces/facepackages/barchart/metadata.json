@@ -43,6 +43,7 @@
                 "Name[sv]": "Kai Uwe Broulik",
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
             }
@@ -90,6 +91,7 @@
         "Name[tr]": "Çubuk Grafik",
         "Name[ug]": "بالداق دىئاگرامما",
         "Name[uk]": "Стовпчикова діаграма",
+        "Name[uz]": "Gistogramma",
         "Name[zh_CN]": "柱状图",
         "Name[zh_TW]": "長條圖",
         "Version": "1.0",

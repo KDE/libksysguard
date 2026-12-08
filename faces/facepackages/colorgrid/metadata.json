@@ -43,6 +43,7 @@
                 "Name[sv]": "Kai Uwe Broulik",
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
             }
@@ -89,6 +90,7 @@
         "Name[sv]": "Färgrutnät",
         "Name[tr]": "Renk Izgarası",
         "Name[uk]": "Кольорова таблиця",
+        "Name[uz]": "Ranglar töri",
         "Name[zh_CN]": "彩色网格",
         "Name[zh_TW]": "色彩格線",
         "Version": "1.0",
