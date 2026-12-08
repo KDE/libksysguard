@@ -534,12 +534,12 @@ static QString formatNumber(const QVariant &value, Unit unit, MetricPrefix prefi
 
 static QString formatTime(const QVariant &value)
 {
-    return KFormat().formatDuration(value.toLongLong() * 1000);
+    return KFormat().formatDuration(qRound64(value.toDouble()) * 1000);
 }
 
 static QString formatTicks(const QVariant &value)
 {
-    auto seconds = value.toLongLong() / sysconf(_SC_CLK_TCK);
+    auto seconds = qRound64(value.toDouble()) / sysconf(_SC_CLK_TCK);
     return KFormat().formatDuration(seconds * 1000);
 }
 
