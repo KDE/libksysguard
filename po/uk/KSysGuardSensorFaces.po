@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KSysGuardSensorFaces\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 20:17+0000\n"
+"POT-Creation-Date: 2026-12-09 13:15+0000\n"
 "PO-Revision-Date: 2025-09-19 20:14+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -25,68 +25,68 @@ msgstr ""
 msgid "Load Preset"
 msgstr "Завантажити шаблон"
 
-#: ConfigAppearance.qml:99
+#: ConfigAppearance.qml:103
 #, kde-format
 msgid "Delete this preset"
 msgstr "Вилучити цей шаблон"
 
-#: ConfigAppearance.qml:125
+#: ConfigAppearance.qml:130
 #, kde-format
 msgid "Presets:"
 msgstr "Шаблони:"
 
-#: ConfigAppearance.qml:129
+#: ConfigAppearance.qml:134
 #, kde-format
 msgid "Load Preset..."
 msgstr "Завантажити шаблон…"
 
-#: ConfigAppearance.qml:134
+#: ConfigAppearance.qml:139
 #, kde-format
 msgid "Get new presets..."
 msgstr "Отримати нові шаблони…"
 
-#: ConfigAppearance.qml:146
+#: ConfigAppearance.qml:151
 #, kde-format
 msgid "Save Settings As Preset"
 msgstr "Зберегти параметри як шаблон"
 
-#: ConfigAppearance.qml:156
+#: ConfigAppearance.qml:161
 #, kde-format
 msgid "Title:"
 msgstr "Заголовок:"
 
-#: ConfigAppearance.qml:162
+#: ConfigAppearance.qml:167
 #, kde-format
 msgid "Show Title"
 msgstr "Показувати заголовок"
 
-#: ConfigAppearance.qml:167
+#: ConfigAppearance.qml:172
 #, kde-format
 msgid "Display Style:"
 msgstr "Стиль показу:"
 
-#: ConfigAppearance.qml:187
+#: ConfigAppearance.qml:192
 #, kde-format
 msgid "Get New Display Styles..."
 msgstr "Отримати нові стилі показу…"
 
-#: ConfigAppearance.qml:197
+#: ConfigAppearance.qml:202
 #, kde-format
 msgid "Minimum Time Between Updates:"
 msgstr "Мінімальний час між оновленнями:"
 
-#: ConfigAppearance.qml:206
+#: ConfigAppearance.qml:211
 #, kde-format
 msgid "No Limit"
 msgstr "Без обмежень"
 
 #. i18ndp doesn't handle floats :(
-#: ConfigAppearance.qml:210
+#: ConfigAppearance.qml:215
 #, kde-format
 msgid "1 second"
 msgstr "1 секунда"
 
-#: ConfigAppearance.qml:212
+#: ConfigAppearance.qml:217
 #, kde-format
 msgid "%1 seconds"
 msgstr "%1 секунд"
