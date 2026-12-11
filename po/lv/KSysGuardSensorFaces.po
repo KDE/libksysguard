@@ -93,9 +93,9 @@ msgstr "%1 sekundes"
 #, kde-format
 msgid "Total Sensor"
 msgid_plural "Total Sensors"
-msgstr[0] "Kopā sensors"
-msgstr[1] "Kopā sensori"
-msgstr[2] "Kopā sensori"
+msgstr[0] "Kopējais sensors"
+msgstr[1] "Kopējie sensori"
+msgstr[2] "Kopējie sensori"
 
 #: ConfigSensors.qml:149
 #, kde-format
@@ -225,7 +225,7 @@ msgstr "Izskats"
 #, kde-format
 msgctxt "@option:check"
 msgid "Stacked charts"
-msgstr "Grēdots"
+msgstr "Grēdotas diagrammas"
 
 #: facepackages/linechart/contents/ui/Config.qml:55
 #, kde-format
@@ -237,7 +237,7 @@ msgstr "Līdzenas līnijas"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Opacity of area below line:"
-msgstr "Necaurspīdība zem rindas:"
+msgstr "Laukuma zem līnijas necaurspīdīgums:"
 
 #: facepackages/linechart/contents/ui/Config.qml:73
 #, kde-format
@@ -282,7 +282,7 @@ msgstr[2] "sekunžu"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Starting angle:"
-msgstr "Sākuma leņķis"
+msgstr "Sākuma leņķis:"
 
 #: facepackages/piechart/contents/ui/Config.qml:43
 #: facepackages/piechart/contents/ui/Config.qml:52

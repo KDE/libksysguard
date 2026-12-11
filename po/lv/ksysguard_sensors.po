@@ -152,7 +152,7 @@ msgstr "[Grupa] Nosaukums"
 #: SensorGroup.cpp:61
 #, kde-format
 msgid "[Group] Total Space"
-msgstr "[Grupa] Kopā vieta"
+msgstr "[Grupa] Kopējā vieta"
 
 #: SensorGroup.cpp:62
 #, kde-format
@@ -162,7 +162,7 @@ msgstr "[Grupa] Izmantotā vieta"
 #: SensorGroup.cpp:63
 #, kde-format
 msgid "[Group] Free Space"
-msgstr "[Grupa} Brīva vieta"
+msgstr "[Grupa] Brīvā vieta"
 
 #: SensorGroup.cpp:64
 #, kde-format
@@ -177,7 +177,7 @@ msgstr "[Grupa] Rakstīšanas ātrums"
 #: SensorGroup.cpp:67
 #, kde-format
 msgid "[Group] Percentage Free"
-msgstr "[Grupa] Procentu brīvs"
+msgstr "[Grupa] Brīvs procentuāli"
 
 #: SensorGroup.cpp:69
 #, kde-format

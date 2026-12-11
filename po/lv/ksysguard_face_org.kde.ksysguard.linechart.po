@@ -34,7 +34,7 @@ msgstr "Rādīt apzīmējumus"
 #, kde-format
 msgctxt "@option:check"
 msgid "Stacked charts"
-msgstr "Grēdots"
+msgstr "Grēdotas diagrammas"
 
 #: contents/ui/Config.qml:55
 #, kde-format
@@ -58,7 +58,7 @@ msgstr "Rādīt Y ass etiķetes"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Opacity of area below line:"
-msgstr "Zonu zem līnijas necaurspīdība:"
+msgstr "Laukuma zem līnijas necaurspīdīgums:"
 
 #: contents/ui/Config.qml:73
 #, kde-format

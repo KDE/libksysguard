@@ -22,7 +22,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title %1 is a number"
 msgid "Voltage %1"
-msgstr "Voltāža %1"
+msgstr "Spriegums %1"
 
 #: SensorsFeatureSensor.cpp:34
 #, kde-format

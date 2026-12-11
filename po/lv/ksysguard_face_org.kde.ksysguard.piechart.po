@@ -28,7 +28,7 @@ msgstr "Rādīt apzīmējumus"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Starting angle:"
-msgstr "Sākuma leņķis"
+msgstr "Sākuma leņķis:"
 
 #: contents/ui/Config.qml:43 contents/ui/Config.qml:52
 #, kde-format
