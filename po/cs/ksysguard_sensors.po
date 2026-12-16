@@ -1,224 +1,225 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the libksysguard package.
 # Vit Pelcak <vit@pelcak.org>, 2022.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: libksysguard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2022-05-19 12:38+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-15 17:38+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 22.04.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: SensorGroup.cpp:31
 #, kde-format
 msgctxt "Total load sensor of all cores"
 msgid "[Group] Total Usage"
-msgstr ""
+msgstr "[Skupina] Celkové využití"
 
 #: SensorGroup.cpp:32
 #, kde-format
 msgctxt "All cores user load sensors"
 msgid "[Group] User Usage"
-msgstr ""
+msgstr "[Skupina] Uživatelské využití"
 
 #: SensorGroup.cpp:33
 #, kde-format
 msgctxt "All cores user system sensors"
 msgid "[Group] System Usage"
-msgstr ""
+msgstr "[Skupina] Využití systému"
 
 #: SensorGroup.cpp:34
 #, kde-format
 msgctxt "All cores wait load sensors"
 msgid "[Group] Wait Usage"
-msgstr ""
+msgstr "[Skupina] Čekání na využití"
 
 #: SensorGroup.cpp:35
 #, kde-format
 msgctxt "All cores clock frequency sensors"
 msgid "[Group] Clock Frequency"
-msgstr ""
+msgstr "[Skupina] Taktovací frekvence"
 
 #: SensorGroup.cpp:36
 #, kde-format
 msgctxt "All cores temperature sensors"
 msgid "[Group] Temperature"
-msgstr ""
+msgstr "[Skupina] Teplota"
 
 #: SensorGroup.cpp:37
 #, kde-format
 msgctxt "All cores names"
 msgid "[Group] Name"
-msgstr ""
+msgstr "[Skupina] Název"
 
 #: SensorGroup.cpp:39
 #, kde-format
 msgctxt "GPU group sensor"
 msgid "[Group] Total Usage"
-msgstr ""
+msgstr "[Skupina] Celkové využití"
 
 #: SensorGroup.cpp:40
 #, kde-format
 msgctxt "GPU group sensor"
 msgid "[Group] Video Memory Used"
-msgstr ""
+msgstr "[Skupina] Použitá videopaměť"
 
 #: SensorGroup.cpp:41
 #, kde-format
 msgctxt "GPU group sensor"
 msgid "[Group] Total Video Memory"
-msgstr ""
+msgstr "[Skupina] Celková videopaměť"
 
 #: SensorGroup.cpp:42
 #, kde-format
 msgctxt "GPU group sensor"
 msgid "[Group] Name"
-msgstr ""
+msgstr "[Skupina] Název"
 
 #: SensorGroup.cpp:44
 #, kde-format
 msgid "[Group] Used"
-msgstr ""
+msgstr "[Skupina] Využití"
 
 #: SensorGroup.cpp:45
 #, kde-format
 msgid "[Group] Available"
-msgstr ""
+msgstr "[Skupina] Dostupné"
 
 #: SensorGroup.cpp:46 SensorGroup.cpp:66
 #, kde-format
 msgid "[Group] Percentage Used"
-msgstr ""
+msgstr "[Skupina] Procentuální využití"
 
 #: SensorGroup.cpp:47
 #, kde-format
 msgid "[Group] Total Size"
-msgstr ""
+msgstr "[Skupina] Celková velikost"
 
 #: SensorGroup.cpp:49
 #, kde-format
 msgid "[Group] Network Name"
-msgstr ""
+msgstr "[Skupina] Název sítě"
 
 #: SensorGroup.cpp:50
 #, kde-format
 msgid "[Group] IPv4 Address"
-msgstr ""
+msgstr "[Skupina] Adresa IPv4"
 
 #: SensorGroup.cpp:51
 #, kde-format
 msgid "[Group] IPv6 Address"
-msgstr ""
+msgstr "[Skupina] Adresa IPv6"
 
 #: SensorGroup.cpp:52
 #, kde-format
 msgid "[Group] Signal Strength"
-msgstr ""
+msgstr "[Skupina] Síla signálu"
 
 #: SensorGroup.cpp:53 SensorGroup.cpp:54
 #, kde-format
 msgid "[Group] Download Rate"
-msgstr ""
+msgstr "[Skupina] Rychlost stahování"
 
 #: SensorGroup.cpp:55
 #, kde-format
 msgid "[Group] Total Downloaded"
-msgstr ""
+msgstr "[Skupina] Celkem staženo"
 
 #: SensorGroup.cpp:56 SensorGroup.cpp:57
 #, kde-format
 msgid "[Group] Upload Rate"
-msgstr ""
+msgstr "[Skupina] Rychlost odesílání"
 
 #: SensorGroup.cpp:58
 #, kde-format
 msgid "[Group] Total Uploaded"
-msgstr ""
+msgstr "[Skupina] Celkem odesláno"
 
 #: SensorGroup.cpp:60
 #, kde-format
 msgid "[Group] Name"
-msgstr ""
+msgstr "[Skupina] Název"
 
 #: SensorGroup.cpp:61
 #, kde-format
 msgid "[Group] Total Space"
-msgstr ""
+msgstr "[Skupina] Celkové místo"
 
 #: SensorGroup.cpp:62
 #, kde-format
 msgid "[Group] Used Space"
-msgstr ""
+msgstr "[Skupina] Použité místo"
 
 #: SensorGroup.cpp:63
 #, kde-format
 msgid "[Group] Free Space"
-msgstr ""
+msgstr "[Skupina] Volné místo"
 
 #: SensorGroup.cpp:64
 #, kde-format
 msgid "[Group] Read Rate"
-msgstr ""
+msgstr "[Skupina] Rychlost čtení"
 
 #: SensorGroup.cpp:65
 #, kde-format
 msgid "[Group] Write Rate"
-msgstr ""
+msgstr "[Skupina] Rychlost zápisu"
 
 #: SensorGroup.cpp:67
 #, kde-format
 msgid "[Group] Percentage Free"
-msgstr ""
+msgstr "[Skupina] Podíl volné"
 
 #: SensorGroup.cpp:69
 #, kde-format
 msgctxt "Power group sensor"
 msgid "[Group] Name"
-msgstr ""
+msgstr "[Skupina] Název"
 
 #: SensorGroup.cpp:70
 #, kde-format
 msgctxt "Power group sensor"
 msgid "[Group] Charge"
-msgstr ""
+msgstr "[Skupina] Nabití"
 
 #: SensorGroup.cpp:71
 #, kde-format
 msgctxt "Power group sensor"
 msgid "[Group] Charge Percentage"
-msgstr ""
+msgstr "[Skupina] Procento nabití"
 
 #: SensorGroup.cpp:72
 #, kde-format
 msgctxt "Power group sensor"
 msgid "[Group] Charging Rate"
-msgstr ""
+msgstr "[Skupina] Rychlost nabíjení"
 
 #: SensorGroup.cpp:73
 #, kde-format
 msgctxt "Power group sensor"
 msgid "[Group] Current Capacity"
-msgstr ""
+msgstr "[Skupina] Současná kapacita"
 
 #: SensorGroup.cpp:74
 #, kde-format
 msgctxt "Power group sensor"
 msgid "[Group] Design Capacity"
-msgstr ""
+msgstr "[Skupina] Navržená kapacita"
 
 #: SensorGroup.cpp:75
 #, kde-format
 msgctxt "Power group sensor"
 msgid "[Group] Health"
-msgstr ""
+msgstr "[Skupina] Zdraví"
 
 #: SensorGroup.cpp:77
 #, kde-format
@@ -228,13 +229,13 @@ msgstr "[Skupina] CPU"
 #: SensorGroup.cpp:78
 #, kde-format
 msgid "[Group] GPU"
-msgstr ""
+msgstr "[Skupina] GPU"
 
 #: SensorGroup.cpp:79
 #, kde-format
 msgctxt "Network group title"
 msgid "[Group] Network Device"
-msgstr ""
+msgstr "[Skupina] Síťové zařízení"
 
 #: SensorGroup.cpp:80
 #, kde-format
@@ -245,7 +246,7 @@ msgstr "[Skupina] Disk"
 #, kde-format
 msgctxt "Power group title"
 msgid "[Group] Power"
-msgstr ""
+msgstr "[Skupina] Napájení"
 
 #: SensorTreeModel.cpp:289
 #, kde-format
