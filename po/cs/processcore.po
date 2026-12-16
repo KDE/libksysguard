@@ -2,21 +2,22 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Lukáš Tinkl <ltinkl@redhat.com>, 2010.
 # SPDX-FileCopyrightText: 2019, 2020, 2021, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: processcore\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-10 00:47+0000\n"
-"PO-Revision-Date: 2024-07-03 10:46+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-15 19:43+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 24.05.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: cgroup_data_model.cpp:50
 #, kde-format
@@ -80,17 +81,17 @@ msgstr "Může se přihlásit"
 #: extended_process_list.cpp:177
 #, kde-format
 msgid "EUID"
-msgstr ""
+msgstr "EUID"
 
 #: extended_process_list.cpp:181
 #, kde-format
 msgid "suid"
-msgstr ""
+msgstr "suid"
 
 #: extended_process_list.cpp:185
 #, kde-format
 msgid "fsuid"
-msgstr ""
+msgstr "fsuid"
 
 #: extended_process_list.cpp:189
 #, kde-format
@@ -100,22 +101,22 @@ msgstr "gid"
 #: extended_process_list.cpp:193
 #, kde-format
 msgid "egid"
-msgstr ""
+msgstr "egid"
 
 #: extended_process_list.cpp:197
 #, kde-format
 msgid "sgid"
-msgstr ""
+msgstr "sgid"
 
 #: extended_process_list.cpp:201
 #, kde-format
 msgid "fsgid"
-msgstr ""
+msgstr "fsgid"
 
 #: extended_process_list.cpp:206
 #, kde-format
 msgid "Tracer Pid"
-msgstr ""
+msgstr "Tracer Pid"
 
 #: extended_process_list.cpp:213
 #, kde-format
@@ -125,12 +126,12 @@ msgstr "tty"
 #: extended_process_list.cpp:214
 #, kde-format
 msgid "The controlling terminal on which this process is running."
-msgstr ""
+msgstr "Řídicí terminál, na kterém tento proces běží."
 
 #: extended_process_list.cpp:217
 #, kde-format
 msgid "User Time"
-msgstr ""
+msgstr "Čas uživatele"
 
 #: extended_process_list.cpp:221
 #, kde-format
@@ -150,7 +151,7 @@ msgstr "Čas"
 #: extended_process_list.cpp:230
 #, kde-format
 msgid "The total user and system time that this process has been running for"
-msgstr ""
+msgstr "Celkový uživatelský a systémový čas, po který tento proces běží"
 
 #: extended_process_list.cpp:235
 #, kde-format
@@ -160,27 +161,27 @@ msgstr "Čas zahájení"
 #: extended_process_list.cpp:245
 #, kde-format
 msgid "User CPU Usage"
-msgstr ""
+msgstr "Uživatelské využití CPU"
 
 #: extended_process_list.cpp:246
 #, kde-format
 msgid "User CPU"
-msgstr ""
+msgstr "CPU uživatele"
 
 #: extended_process_list.cpp:253
 #, kde-format
 msgid "System CPU Usage"
-msgstr ""
+msgstr "Systémové využití CPU"
 
 #: extended_process_list.cpp:254
 #, kde-format
 msgid "System CPU"
-msgstr ""
+msgstr "CPU systému"
 
 #: extended_process_list.cpp:263
 #, kde-format
 msgid "Total CPU Usage"
-msgstr ""
+msgstr "Celkové využití CPU"
 
 #: extended_process_list.cpp:269
 #, kde-format
@@ -195,42 +196,44 @@ msgstr "Momentální využití CPU procesem."
 #: extended_process_list.cpp:278
 #, kde-format
 msgid "Group User CPU Usage"
-msgstr ""
+msgstr "Skupinové využití CPU uživateli"
 
 #: extended_process_list.cpp:282
 #, kde-format
 msgid "The amount of userspace CPU used by this process and all its children."
 msgstr ""
+"Množství času CPU v uživatelském prostoru, které spotřebovává tento proces a "
+"všichni jeho potomci."
 
 #: extended_process_list.cpp:290
 #, kde-format
 msgid "Group System CPU Usage"
-msgstr ""
+msgstr "Skupinové využití CPU systémem"
 
 #: extended_process_list.cpp:294
 #, kde-format
 msgid "The amount of system CPU used by this process and all its children."
-msgstr ""
+msgstr "Množství času CPU využívané tímto procesem a všemi jeho potomky."
 
 #: extended_process_list.cpp:303
 #, kde-format
 msgid "Group Total CPU Usage"
-msgstr ""
+msgstr "Celkové skupinové využití CPU"
 
 #: extended_process_list.cpp:309
 #, kde-format
 msgid "Group CPU"
-msgstr ""
+msgstr "CPU skupiny"
 
 #: extended_process_list.cpp:310
 #, kde-format
 msgid "The total amount of CPU used by this process and all its children."
-msgstr ""
+msgstr "Celkové využití CPU tímto procesem a všemi jeho potomky."
 
 #: extended_process_list.cpp:317
 #, kde-format
 msgid "Nice Level"
-msgstr ""
+msgstr "Priorita nice"
 
 #: extended_process_list.cpp:319
 #, kde-format
@@ -238,6 +241,9 @@ msgid ""
 "The priority with which this process is being run. For the normal scheduler, "
 "this ranges from 19 (very nice, least priority) to -19 (top priority)."
 msgstr ""
+"Priorita, s jakou je tento proces spouštěn. U standardního plánovače se "
+"pohybuje v rozmezí od 19 (velmi nízká, nejnižší priorita) do -19 (nejvyšší "
+"priorita)."
 
 #: extended_process_list.cpp:323
 #, kde-format
@@ -247,17 +253,17 @@ msgstr "Plánovač"
 #: extended_process_list.cpp:328
 #, kde-format
 msgid "IO Priority Class"
-msgstr ""
+msgstr "Třída priority IO"
 
 #: extended_process_list.cpp:334
 #, kde-format
 msgid "IO Nice Level"
-msgstr ""
+msgstr "Úroveň IO nice"
 
 #: extended_process_list.cpp:338
 #, kde-format
 msgid "VM Size"
-msgstr ""
+msgstr "Velikost VM"
 
 #: extended_process_list.cpp:343
 #, kde-format
@@ -266,16 +272,19 @@ msgid ""
 "included shared libraries, graphics memory, files on disk, and so on. This "
 "number is almost meaningless."
 msgstr ""
+"Jedná se o velikost prostoru virtuální paměti, kterou proces využívá, včetně "
+"sdílených knihoven, grafické paměti, souborů na disku atd. Toto číslo je "
+"prakticky bezvýznamné."
 
 #: extended_process_list.cpp:348
 #, kde-format
 msgid "Resident Memory Usage"
-msgstr ""
+msgstr "Rezidentní využití paměti"
 
 #: extended_process_list.cpp:350
 #, kde-format
 msgid "Resident"
-msgstr ""
+msgstr "Rezidentní"
 
 #: extended_process_list.cpp:354
 #, kde-format
@@ -283,11 +292,13 @@ msgid ""
 "This is the amount of physical memory that this process is using and "
 "includes the amount of memory used by shared libraries."
 msgstr ""
+"Jedná se o velikost fyzické paměti, kterou tento proces využívá, včetně "
+"paměti využívané sdílenými knihovnami."
 
 #: extended_process_list.cpp:358
 #, kde-format
 msgid "Private Memory Usage"
-msgstr ""
+msgstr "Soukromé využití paměti"
 
 #: extended_process_list.cpp:360
 #, kde-format
@@ -301,11 +312,15 @@ msgid ""
 "and approximates the Private memory usage of the process. It does not "
 "include any swapped out memory, nor the code size of its shared libraries."
 msgstr ""
+"Jedná se o množství fyzické paměti, kterou tento proces sám o sobě využívá, "
+"a přibližně odpovídá hodnotě soukromého využití paměti daného procesu. "
+"Nezahrnuje paměť přesunutou do odkládacího prostoru ani velikost kódu jeho "
+"sdílených knihoven."
 
 #: extended_process_list.cpp:371
 #, kde-format
 msgid "Shared Memory Usage"
-msgstr ""
+msgstr "Sdílené využití paměti"
 
 #: extended_process_list.cpp:380
 #, kde-format
@@ -319,18 +334,21 @@ msgid ""
 "shared libraries are using. This memory is shared among all processes that "
 "use this library."
 msgstr ""
+"Toto je přibližná velikost skutečné fyzické paměti, kterou využívají sdílené "
+"knihovny tohoto procesu. Tuto paměť sdílejí všechny procesy, které tuto "
+"knihovnu používají."
 
 #: extended_process_list.cpp:390
 #, kde-format
 msgctxt "@title:column"
 msgid "Proportional Memory Usage"
-msgstr ""
+msgstr "Proporciální využití paměti"
 
 #: extended_process_list.cpp:393
 #, kde-format
 msgctxt "@title:column"
 msgid "Proportional"
-msgstr ""
+msgstr "Proporcionální"
 
 #: extended_process_list.cpp:400
 #, kde-format
@@ -342,18 +360,23 @@ msgid ""
 "process' private memory. This value may not be available for certain "
 "processes."
 msgstr ""
+"Jedná se o přibližnou hodnotu skutečného objemu fyzické paměti, kterou tento "
+"proces využívá. Vypočítá se tak, že se podíl tohoto procesu na sdílené "
+"paměti vydělí počtem procesů, které tuto paměť sdílejí, a k tomu se přičte "
+"soukromá paměť tohoto procesu. U některých procesů nemusí být tato hodnota k "
+"dispozici."
 
 #: extended_process_list.cpp:407
 #, kde-format
 msgctxt "@title:column"
 msgid "Memory Usage"
-msgstr ""
+msgstr "Spotřeba paměti"
 
 #: extended_process_list.cpp:410
 #, kde-format
 msgctxt "@title:column"
 msgid "Memory"
-msgstr ""
+msgstr "Paměť"
 
 #: extended_process_list.cpp:417
 #, kde-format
@@ -364,18 +387,23 @@ msgid ""
 "the Private Memory Usage if that has a value, and the Resident Memory Usage "
 "otherwise."
 msgstr ""
+"Jedná se o přibližný odhad skutečného množství fyzické paměti, kterou tento "
+"proces využívá. Pokud je k dispozici hodnota pro proporcionální využití "
+"paměti, použije se tato; pokud je k dispozici hodnota pro soukromé využití "
+"paměti, použije se tato; v opačném případě se použije hodnota pro rezidentní "
+"využití paměti."
 
 #: extended_process_list.cpp:422
 #, kde-format
 msgctxt "@title:column"
 msgid "Swap Usage"
-msgstr ""
+msgstr "Využití odkládacího prostoru"
 
 #: extended_process_list.cpp:423
 #, kde-format
 msgctxt "@title:column"
 msgid "Swap"
-msgstr ""
+msgstr "Odkládací prostor"
 
 #: extended_process_list.cpp:427
 #, kde-format
@@ -383,6 +411,8 @@ msgctxt "@info:tooltip"
 msgid ""
 "This is an approximation of the amount of swap memory this process is using."
 msgstr ""
+"Toto je přibližný údaj o velikosti paměti odkládacího prostoru, kterou tento "
+"proces využívá."
 
 # Tohle vypadá na název vlastnosti. Jméno bycvh nechal pro lidi a zvířata.
 #: extended_process_list.cpp:431
@@ -413,42 +443,42 @@ msgstr "Stav"
 #: extended_process_list.cpp:451
 #, kde-format
 msgid "IO Characters Read"
-msgstr ""
+msgstr "Načtené znaky IO"
 
 #: extended_process_list.cpp:460
 #, kde-format
 msgid "IO Characters Written"
-msgstr ""
+msgstr "Zapsané znaky IO"
 
 #: extended_process_list.cpp:469
 #, kde-format
 msgid "IO Read Syscalls"
-msgstr ""
+msgstr "Systémové volání pro čtení I/O"
 
 #: extended_process_list.cpp:478
 #, kde-format
 msgid "IO Read Syscalls Rate"
-msgstr ""
+msgstr "Rychlost systémových volání pro čtení I/O"
 
 #: extended_process_list.cpp:487
 #, kde-format
 msgid "IO Write Syscalls"
-msgstr ""
+msgstr "Systémové volání pro zápis I/O"
 
 #: extended_process_list.cpp:496
 #, kde-format
 msgid "IO Write Syscalls Rate"
-msgstr ""
+msgstr "Rychlost systémových volání pro zápis I/O"
 
 #: extended_process_list.cpp:505
 #, kde-format
 msgid "IO Characters Actually Read"
-msgstr ""
+msgstr "Aktuálně načtené znaky IO"
 
 #: extended_process_list.cpp:514
 #, kde-format
 msgid "IO Characters Read Rate"
-msgstr ""
+msgstr "Rychlost načtených znaků IO"
 
 #: extended_process_list.cpp:517
 #, kde-format
@@ -456,11 +486,13 @@ msgid ""
 "The read rate for all of a process' IO, including disk cache and other "
 "nonphysical IO."
 msgstr ""
+"Rychlost čtení pro všechny IO procesu, včetně diskové mezipaměti a dalších "
+"nefyzických IO."
 
 #: extended_process_list.cpp:524
 #, kde-format
 msgid "IO Characters Written Rate"
-msgstr ""
+msgstr "Rychlost zapsaných znaků IO"
 
 #: extended_process_list.cpp:527
 #, kde-format
@@ -468,11 +500,13 @@ msgid ""
 "The write rate for all of a process' IO, including disk cache and other "
 "nonphysical IO."
 msgstr ""
+"Rychlost zápisu pro všechny IO procesu, včetně diskové mezipaměti a dalších "
+"nefyzických IO."
 
 #: extended_process_list.cpp:534
 #, kde-format
 msgid "Disk Read Rate"
-msgstr ""
+msgstr "Rychlost čtení z disku"
 
 #: extended_process_list.cpp:538
 #, kde-format
@@ -482,12 +516,12 @@ msgstr "Čtení"
 #: extended_process_list.cpp:539
 #, kde-format
 msgid "The rate of data being read from disk."
-msgstr ""
+msgstr "Rychlost čtení dat z disku."
 
 #: extended_process_list.cpp:545
 #, kde-format
 msgid "Disk Write Rate"
-msgstr ""
+msgstr "Rychlost zápisu na disk"
 
 #: extended_process_list.cpp:549
 #, kde-format
@@ -497,7 +531,7 @@ msgstr "Zápis"
 #: extended_process_list.cpp:550
 #, kde-format
 msgid "The rate of data being written to the disk."
-msgstr ""
+msgstr "Rychlost zápisu dat na disk."
 
 #: extended_process_list.cpp:556
 #, kde-format
@@ -514,7 +548,7 @@ msgstr "GPU %1"
 #, kde-format
 msgctxt "@title %1 is vendor name"
 msgid "%1 GPU"
-msgstr ""
+msgstr "%1 GPU"
 
 #: plugins/gpu/gpu.cpp:40
 #, kde-format
@@ -534,7 +568,7 @@ msgstr "Paměť GPU"
 #: plugins/gpu/gpu.cpp:137
 #, kde-format
 msgid "Displays which GPU the process is using"
-msgstr ""
+msgstr "Zobrazí, kterou GPU proces používá"
 
 #: plugins/network/network.cpp:36
 #, kde-format
@@ -716,12 +750,12 @@ msgstr "Nebyly nalezeny odpovídající procesy."
 #: process_controller.cpp:364
 #, kde-format
 msgid "Not supported on the current system."
-msgstr ""
+msgstr "Na aktuálním systému není podporováno."
 
 #: process_controller.cpp:366
 #, kde-format
 msgid "The user cancelled."
-msgstr ""
+msgstr "Uživatel zrušil akci."
 
 #: process_controller.cpp:368
 #, kde-format
