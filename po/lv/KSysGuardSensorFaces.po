@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the libksysguard package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libksysguard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 22:03+0000\n"
-"PO-Revision-Date: 2025-11-11 19:13+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,32 +22,32 @@ msgstr ""
 #: ConfigAppearance.qml:72
 #, kde-format
 msgid "Load Preset"
-msgstr "Ielādēt priekšiestatījumu"
+msgstr "Ielādēt sagatavi"
 
 #: ConfigAppearance.qml:103
 #, kde-format
 msgid "Delete this preset"
-msgstr "Dzēst šo priekšiestatījumu"
+msgstr "Dzēst šo sagatavi"
 
 #: ConfigAppearance.qml:130
 #, kde-format
 msgid "Presets:"
-msgstr "Priekšiestatījumi:"
+msgstr "Sagataves:"
 
 #: ConfigAppearance.qml:134
 #, kde-format
 msgid "Load Preset..."
-msgstr "Ielādēt priekšiestatījumu..."
+msgstr "Ielādēt sagatavi..."
 
 #: ConfigAppearance.qml:139
 #, kde-format
 msgid "Get new presets..."
-msgstr "Iegūt jaunus priekšiestatījumus..."
+msgstr "Iegūt jaunas sagataves..."
 
 #: ConfigAppearance.qml:151
 #, kde-format
 msgid "Save Settings As Preset"
-msgstr "Saglabāt iestatījumus kā priekšiestatījumu"
+msgstr "Saglabāt iestatījumus kā sagatavi"
 
 #: ConfigAppearance.qml:161
 #, kde-format
@@ -111,7 +112,7 @@ msgstr "Tikai teksta sensori"
 #, kde-format
 msgctxt "@title:group General options"
 msgid "General:"
-msgstr "Pamata:"
+msgstr "Vispārīgi:"
 
 #: facepackages/barchart/contents/ui/Config.qml:37
 #: facepackages/linechart/contents/ui/Config.qml:47
@@ -313,7 +314,7 @@ msgstr "Grupēt sensorus, ievērojot kopējo sensoru vērtību."
 #, kde-format
 msgctxt "@label"
 msgid "Click to select a sensor…"
-msgstr "Klikšķiniet, lai atlasītu sensoru..."
+msgstr "Klikšķiniet, lai atlasītu sensoru…"
 
 #: import/Choices.qml:373
 #, kde-format
