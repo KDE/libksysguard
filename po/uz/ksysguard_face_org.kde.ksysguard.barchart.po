@@ -1,0 +1,89 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ksysguard_face_org.kde.ksysguard.barchart\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: contents/ui/Config.qml:35
+#, kde-format
+msgctxt "@title:group General options"
+msgid "General:"
+msgstr "Umumiy:"
+
+#: contents/ui/Config.qml:37
+#, kde-format
+msgctxt "@option:check"
+msgid "Show legend"
+msgstr "Tuşuntirişni (legendani) körsatiş"
+
+#: contents/ui/Config.qml:41
+#, kde-format
+msgctxt "@option:check"
+msgid "Stacked bars"
+msgstr "Ustma-ust ustunlar"
+
+#: contents/ui/Config.qml:49
+#, kde-format
+msgctxt "@label for radiobutton group, Orientation of bar chart"
+msgid "Bar orientation:"
+msgstr "Ustun yönalişi:"
+
+#: contents/ui/Config.qml:51
+#, kde-format
+msgctxt "@option:radio Vertical option for the bar chart"
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: contents/ui/Config.qml:56
+#, kde-format
+msgctxt "@option:radio Horizontal option for the bar chart"
+msgid "Horizontal"
+msgstr "Gorizontal"
+
+#: contents/ui/Config.qml:67
+#, kde-format
+msgctxt "@label Options about axis and label of bar chart"
+msgid "Axis:"
+msgstr "Öq:"
+
+#: contents/ui/Config.qml:69
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Y axis labels"
+msgstr "Y öqi yorliqlarini körsatiş"
+
+#: contents/ui/Config.qml:74
+#, kde-format
+msgctxt "@option:check"
+msgid "Show grid lines"
+msgstr "Tör çiziqlarini körsatiş"
+
+#: contents/ui/Config.qml:78
+#, kde-format
+msgctxt "@option:check"
+msgid "Automatic data range"
+msgstr "Avtomatik maʼlumotlar oraliği"
+
+#: contents/ui/Config.qml:82
+#, kde-format
+msgctxt "@label:spinbox data range"
+msgid "From:"
+msgstr "Dan:"
+
+#: contents/ui/Config.qml:89
+#, kde-format
+msgctxt "@label:spinbox data range"
+msgid "To:"
+msgstr "Gaça:"
