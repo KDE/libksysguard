@@ -53,6 +53,13 @@ ColumnLayout {
       return array1.every(function(value, index) { return value === array2[index]});
   }
 
+    // Empty labels are not saved and saved labels come back sorted by key
+    function labelsCompare(labels1, labels2) {
+        const keys1 = Object.keys(labels1).filter(key => labels1[key]);
+        const keys2 = Object.keys(labels2).filter(key => labels2[key]);
+        return keys1.length === keys2.length && keys1.every(key => labels1[key] === labels2[key]);
+    }
+
   function saveConfig() {
         controller.totalSensors = cfg_totalSensors;
         controller.highPrioritySensorIds = cfg_highPrioritySensorIds;
@@ -80,7 +87,7 @@ ColumnLayout {
             cfg_lowPrioritySensorIds = controller.lowPrioritySensorIds;
             lowPriorityChoice.selected = controller.lowPrioritySensorIds;
         }
-        if(JSON.stringify(cfg_sensorLabels) != JSON.stringify(controller.sensorLabels)) {
+        if (!labelsCompare(cfg_sensorLabels, controller.sensorLabels)) {
             cfg_sensorLabels = controller.sensorLabels;
         }
     }
