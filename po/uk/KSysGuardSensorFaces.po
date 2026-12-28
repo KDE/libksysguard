@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KSysGuardSensorFaces\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:03+0000\n"
+"POT-Creation-Date: 2026-12-27 14:22+0000\n"
 "PO-Revision-Date: 2025-09-19 20:14+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -91,7 +91,7 @@ msgstr "1 секунда"
 msgid "%1 seconds"
 msgstr "%1 секунд"
 
-#: ConfigSensors.qml:131
+#: ConfigSensors.qml:138
 #, kde-format
 msgid "Total Sensor"
 msgid_plural "Total Sensors"
@@ -100,12 +100,12 @@ msgstr[1] "Загальні датчики"
 msgstr[2] "Загальні датчики"
 msgstr[3] "Загальний датчик"
 
-#: ConfigSensors.qml:149
+#: ConfigSensors.qml:156
 #, kde-format
 msgid "Sensors"
 msgstr "Датчики"
 
-#: ConfigSensors.qml:174
+#: ConfigSensors.qml:181
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "Лише текстові датчики"
@@ -319,12 +319,12 @@ msgctxt "@label"
 msgid "Click to select a sensor…"
 msgstr "Клацніть, щоб вибрати датчик…"
 
-#: import/Choices.qml:373
+#: import/Choices.qml:372
 #, kde-format
 msgid "Search..."
 msgstr "Шукати…"
 
-#: import/Choices.qml:387
+#: import/Choices.qml:386
 #, kde-format
 msgctxt "@action:button"
 msgid "Back"

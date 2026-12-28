@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KSysGuardSensorFaces\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:03+0000\n"
+"POT-Creation-Date: 2026-12-27 14:22+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -87,19 +87,19 @@ msgstr "1 soniya"
 msgid "%1 seconds"
 msgstr "%1 soniya"
 
-#: ConfigSensors.qml:131
+#: ConfigSensors.qml:138
 #, kde-format
 msgid "Total Sensor"
 msgid_plural "Total Sensors"
 msgstr[0] "Jami sensor"
 msgstr[1] "Jami sensorlar"
 
-#: ConfigSensors.qml:149
+#: ConfigSensors.qml:156
 #, kde-format
 msgid "Sensors"
 msgstr "Datçiklar"
 
-#: ConfigSensors.qml:174
+#: ConfigSensors.qml:181
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "Faqat matnli datçiklar"
@@ -311,12 +311,12 @@ msgctxt "@label"
 msgid "Click to select a sensor…"
 msgstr "Datçikni tanlaş uçun bosing…"
 
-#: import/Choices.qml:373
+#: import/Choices.qml:372
 #, kde-format
 msgid "Search..."
 msgstr "Qidiriş..."
 
-#: import/Choices.qml:387
+#: import/Choices.qml:386
 #, kde-format
 msgctxt "@action:button"
 msgid "Back"

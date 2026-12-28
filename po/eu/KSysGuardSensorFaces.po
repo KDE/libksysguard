@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libksysguard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:03+0000\n"
+"POT-Creation-Date: 2026-12-27 14:22+0000\n"
 "PO-Revision-Date: 2025-09-20 04:21+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -91,19 +91,19 @@ msgstr "segundo 1"
 msgid "%1 seconds"
 msgstr "%1 segundo"
 
-#: ConfigSensors.qml:131
+#: ConfigSensors.qml:138
 #, kde-format
 msgid "Total Sensor"
 msgid_plural "Total Sensors"
 msgstr[0] "Guztizkoen sentsorea"
 msgstr[1] "Guztizkoen sentsoreak"
 
-#: ConfigSensors.qml:149
+#: ConfigSensors.qml:156
 #, kde-format
 msgid "Sensors"
 msgstr "Sentsoreak"
 
-#: ConfigSensors.qml:174
+#: ConfigSensors.qml:181
 #, kde-format
 msgid "Text-Only Sensors"
 msgstr "Testu-soileko sentsoreak"
@@ -315,12 +315,12 @@ msgctxt "@label"
 msgid "Click to select a sensor…"
 msgstr "Egin klik sentsore bat hautatzeko..."
 
-#: import/Choices.qml:373
+#: import/Choices.qml:372
 #, kde-format
 msgid "Search..."
 msgstr "Bilatu..."
 
-#: import/Choices.qml:387
+#: import/Choices.qml:386
 #, kde-format
 msgctxt "@action:button"
 msgid "Back"
